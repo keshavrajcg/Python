@@ -152,7 +152,7 @@ while len(username) < 5 or " " in username or len(password.strip()) < 8:
 print("Username and password accepted!")
 
 
-# Q16
+# Q16 ai
 a = float(input("Enter first number: "))
 operator = input("Enter operator (+, -, *, /): ")
 
@@ -176,7 +176,7 @@ else:
 print("Result:", result)
 
 
-# Q17
+# Q17 ai
 balance = 10000
 
 while True:
@@ -216,7 +216,7 @@ while True:
         print("Invalid choice. Select 1, 2, 3, or 4.")
 
 
-# Q18
+# Q18 ai
 month = int(input("Enter month (1-12): "))
 day = int(input("Enter day (1-31): "))
 
@@ -229,7 +229,7 @@ print("Accepted month:", month)
 print("Accepted day:", day)
 
 
-# Q19
+# Q19 ai
 quantity = int(input("Enter product quantity: "))
 
 while quantity <= 0:
@@ -245,7 +245,7 @@ total = quantity * price
 print("Total cost:", total)
 
 
-# Q20
+# Q20 ai
 count = int(input("How many numbers do you want to enter (1-20)? "))
 
 while count < 1 or count > 20:

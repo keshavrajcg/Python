@@ -211,7 +211,7 @@ print_box()
 print_box()
 
 
-# Q20
+# Q20 ai
 def title():
     print("==============================")
     print("       STUDENT PROGRAM")
@@ -229,3 +229,62 @@ def closing_message():
 title()
 menu()
 closing_message()
+
+
+
+#Q21
+def greet():
+    print("Hello")
+
+
+#Q22
+def welcome():
+    print("Welcome")
+
+welcome()
+
+
+#Q23
+# show()
+
+def show():
+    print("Hello")
+show()
+
+
+#Q24
+def print_report():
+    print("Report")
+
+print_report()
+
+
+#Q25
+def a():
+    print("A")
+
+def b():
+    print("B")
+
+a()
+b()
+a()     # A , B , A  
+
+
+#Q26
+def message():
+    print("Python")
+
+message()
+message()
+message()
+message()
+
+
+
+#Q27
+def example():
+    print("One")
+    print("Two")
+
+print("Three")
