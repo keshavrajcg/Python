@@ -174,21 +174,58 @@
 #             print(i,j)
     
 
-#Q19
-N = int(input("Enter a number :"))
+# #Q19
+# N = int(input("Enter a number :"))
 
-for i in range(1,N+1):
-    for j in range(1,N+1):
-        if (i==1 and j==2) or (i==2) or (i==3 and j ==2):
-            print(i,j, i*j)
+# for i in range(1,N+1):
+#     for j in range(1,N+1):
+#         if (i==1 and j==2) or (i==2) or (i==3 and j ==2):
+#             print(i,j, i*j)
     
-##
+# ##
 
-N = int(input("Enter a number: "))
+# N = int(input("Enter a number: "))
 
-for i in range(1, N + 1):
-    for j in range(1, N + 1):
-        if (i == 1 and j == 2) or (i == 2) or (i == 3 and j == 2):
-            print(i, j, i * j)
+# for i in range(1, N + 1):
+#     for j in range(1, N + 1):
+#         if (i == 1 and j == 2) or (i == 2) or (i == 3 and j == 2):
+#             print(i, j, i * j)
 
 
+# #Q20
+# n = int(input("Enter a number :"))
+# for i in  range(1,n+1):
+#     for j in range(1,n+1):
+#         if (i==j):
+#             print("SPEICAL", end=" ")
+#         elif i+j == n+1:
+#             print("PAIR")
+#         else:
+#             print("NORMAL")
+# print()
+
+
+# Q21
+cat = "CAT"
+for i in cat:
+    for j in i:
+        print(j*3 , end=" ")
+    print()
+
+
+# Q22
+word = "AB"
+for i in word:
+    for j in range(3):
+        print(i,j)
+
+
+# Q23
+chr = "AB"
+for i in chr:
+    for j in chr:
+        if i==j:
+            print(i+" Same "+j)
+        if i!=j:
+            print(i +" NOt same "+ j )
+        

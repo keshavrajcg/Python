@@ -1,0 +1,5 @@
+Python is easy
+
+Files store data
+Python is fun
+I love coding

@@ -279,3 +279,112 @@ stop_at_zero(5)
 # Q18
 # The recursion will give limit RecursionError as Python has a limit on the recursion depth such a large execution,
 # As loops don't create multiple nested function calls it can be a better choice
+
+# Revisited questions ;
+
+# Q5
+def countdown(n):
+    if n==0:
+        return "Done!"
+
+    print(n)
+    return countdown(n-1)
+
+print(countdown(3))
+
+# Q6
+def count_up(n):
+    if n == 0:
+        return 
+
+    count_up(n-1)
+    print(n)
+
+count_up(4)
+
+# Q7
+def sum_to(n):
+    if n == 0:
+        return n
+
+    return n + sum_to(n-1)
+
+print(sum_to(5))
+
+# Q8
+def facto(n):
+    if n==0:
+        return 1
+
+    return n * facto(n-1)
+
+print(facto(4))
+
+# Q9
+def digit_sum(n):
+    if n==0:
+        return n
+
+    return n%10 + digit_sum(n//10)
+print(digit_sum(583))
+print(digit_sum(0))
+
+# Q10
+def power(base, exponent):
+    if exponent == 0:
+        return 1
+
+    return base * power(base, exponent-1)
+
+print(power(2,5))
+print(power(9,0))
+
+# Q11
+def count_digits(n):
+    if n < 10:
+        return 1
+
+    
+    return 1+ count_digits(n//10)
+    
+print(count_digits(0))
+print(count_digits(5382))
+
+# Q12
+def reverse_text(n):
+    if n == "":
+        return ""
+
+    return reverse_text(n[1:]) + n[0]
+
+print(reverse_text("cat"))
+
+# Q13
+def fibonacci(n):
+    if n == 0:
+        return 0
+    if n==1:
+        return 1
+    
+    return fibonacci(n-1) + fibonacci(n-2)
+
+print(fibonacci(6))
+print(fibonacci(0))
+print(fibonacci(1))
+
+# Q14
+def max_digit(n):
+    if n ==0:
+        return 0
+
+    a=n%10
+    b= max_digit(n//10)
+
+    if a>b:
+        return a
+    else:return b
+     
+print(max_digit(555))
+print(max_digit(4729))
+print(max_digit(0))
+
